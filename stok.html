@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Stok Bahan Ajar</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="page-content">
+
+  <div class="card">
+
+    <div class="card-header">
+      <h3>📚 Informasi Stok Bahan Ajar</h3>
+    </div>
+
+    <div class="card-body">
+
+      <div class="table-wrapper">
+
+        <table>
+          <thead>
+            <tr>
+              <th>📸 Cover</th>
+              <th>📦 Kode</th>
+              <th>📖 Nama Barang</th>
+              <th>🏷️ Jenis</th>
+              <th>📊 Stok</th>
+            </tr>
+          </thead>
+
+          <tbody id="tabelStok"></tbody>
+
+        </table>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stok Bahan Ajar</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="page-content">
+
+  <!-- CARD INPUT -->
+  <div class="card">
+
+    <div class="card-header">
+      <h3>➕ Tambah Stok Bahan Ajar</h3>
+    </div>
+
+    <div class="card-body">
+
+      <div class="form-group">
+        <input type="text" id="kodeBarang" class="form-control" placeholder="Kode Barang">
+      </div>
+
+      <div class="form-group">
+        <input type="text" id="namaBarang" class="form-control" placeholder="Nama Barang">
+      </div>
+
+      <div class="form-group">
+        <input type="text" id="jenisBarang" class="form-control" placeholder="Jenis Barang">
+      </div>
+
+      <div class="form-group">
+        <input type="number" id="stokBarang" class="form-control" placeholder="Jumlah Stok">
+      </div>
+
+      <button class="btn btn-primary" onclick="tambahStok()">
+        ➕ Tambah Data
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- CARD TABLE -->
+  <div class="card" style="margin-top: 20px;">
+
+    <div class="card-header">
+      <h3>📚 Informasi Stok Bahan Ajar</h3>
+    </div>
+
+    <div class="card-body">
+
+      <div class="table-wrapper">
+
+        <table>
+          <thead>
+            <tr>
+              <th>📦 Kode</th>
+              <th>📖 Nama Barang</th>
+              <th>🏷️ Jenis</th>
+              <th>📊 Stok</th>
+            </tr>
+          </thead>
+
+          <tbody id="tabelStok"></tbody>
+
+        </table>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Tracking Pengiriman</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="page-content">
+
+  <div class="card">
+
+    <div class="card-header">
+      <h3>🚚 Tracking Pengiriman Bahan Ajar</h3>
+    </div>
+
+    <div class="card-body">
+
+      <div class="form-group">
+        <label>Nomor Delivery Order</label>
+        <input type="text" id="noDO" class="form-control" placeholder="Masukkan Nomor DO">
+      </div>
+
+      <button class="btn btn-primary" onclick="cariDO()">
+        🔍 Cari
+      </button>
+
+      <div id="hasilTracking" class="mt-4"></div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
